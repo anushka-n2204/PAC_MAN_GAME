@@ -1,5 +1,7 @@
 # 👻 Pac-Man A* Algorithm
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A browser-based Pac-Man clone with a soft "claymorphism" UI, built in a single self-contained HTML file. Ghost movement is driven by an A* pathfinding search instead of hand-scripted chase logic.
 
 ## ✨ Features
@@ -30,8 +32,8 @@ No installation or build required.
 2. Open `index.html` directly in any modern browser (Chrome, Edge, Firefox, Safari).
 
 ```bash
-git clone https://github.com/anushka-n2204/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/anushka-n2204/PAC_MAN_GAME.git
+cd PAC_MAN_GAME
 open index.html   # or just double-click the file
 ```
 
@@ -61,3 +63,7 @@ index.html
 ## 📝 Notes
 
 This project was built as a hands-on exercise in implementing A* pathfinding for real-time game AI, alongside canvas rendering and finite-state game logic (scatter/chase/frightened/eyes modes).
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
